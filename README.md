@@ -6,7 +6,6 @@
   <a href="mailto:anujxsrivastava@gmail.com"><img src="https://img.shields.io/badge/Email-334155?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
   <a href="https://github.com/anujxsrivastava?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"></a></p>
   <img src="https://komarev.com/ghpvc/?username=anujxsrivastava&amp;label=Profile%20views&amp;color=0d9488&amp;style=flat-square" alt="Profile views">
-  <img src="https://img.shields.io/github/followers/anujxsrivastava?label=Followers&amp;style=flat-square&amp;logo=github&amp;color=6366f1" alt="GitHub followers">
 </div>
 
 ## About me
@@ -94,17 +93,15 @@ I build Python tools, backend systems and full-stack applications that solve pra
 
 [Explore all public repositories →](https://github.com/anujxsrivastava?tab=repositories)
 
-## GitHub activity
+## GitHub activity & project quality
+
+<img src="./assets/project-quality.svg" alt="Public projects: 17 of 17 CI workflows passed and README badges verified, during the 22 December 2026 audit" width="100%">
 
 <div align="center">
-  <a href="https://github.com/anujxsrivastava?tab=repositories">
-    <img src="https://github-readme-stats.vercel.app/api?username=anujxsrivastava&amp;show_icons=true&amp;hide_border=true&amp;theme=tokyonight&amp;include_all_commits=true" width="49%" alt="GitHub statistics">
-  </a>
-  <a href="https://github.com/anujxsrivastava?tab=repositories">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anujxsrivastava&amp;layout=compact&amp;hide_border=true&amp;theme=tokyonight" width="49%" alt="Most used languages in public repositories">
-  </a>
-  <p><img src="https://streak-stats.demolab.com/?user=anujxsrivastava&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub contribution streak"></p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=anujxsrivastava&amp;theme=tokyo-night&amp;hide_border=true&amp;area=true" width="100%" alt="Recent contribution activity graph">
+  <p>
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anujxsrivastava&amp;layout=compact&amp;hide_border=true&amp;theme=tokyonight" width="42%" alt="Most used languages in public repositories">
+    <img src="https://streak-stats.demolab.com/?user=anujxsrivastava&amp;theme=tokyonight&amp;hide_border=true" width="56%" alt="GitHub contribution streak">
+  </p>
 </div>
 
 ### Contribution snake

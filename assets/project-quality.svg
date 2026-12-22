@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 190" role="img" aria-labelledby="title desc">
+  <title id="title">Public project quality snapshot, 22 December 2026</title>
+  <desc id="desc">17 public nonempty project repositories; 17 of 17 CI workflows passed during the audit, and all 17 README CI badges were verified.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1428"/><stop offset="1" stop-color="#18223f"/></linearGradient></defs>
+  <rect width="900" height="190" rx="14" fill="url(#bg)"/>
+  <rect x="1" y="1" width="898" height="188" rx="13" fill="none" stroke="#586c94" stroke-opacity=".35"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="25" y="28" fill="#9eadd4" font-size="13" font-weight="600" letter-spacing="1.4">PUBLIC PROJECTS</text>
+    <text x="875" y="28" text-anchor="end" fill="#9eadd4" font-size="13">Audit snapshot · 22 Dec 2026</text>
+    <path d="M300 51V148M600 51V148" stroke="#53658a" stroke-opacity=".5"/>
+    <g text-anchor="middle">
+      <text x="150" y="99" font-size="43" font-weight="700" fill="#f5f8ff">17</text>
+      <text x="150" y="123" font-size="14" fill="#c4d1ed">Public project repositories</text>
+      <text x="450" y="99" font-size="43" font-weight="700" fill="#44e7bf">17/17</text>
+      <text x="450" y="123" font-size="14" fill="#c4d1ed">CI workflows passed</text>
+      <text x="750" y="99" font-size="43" font-weight="700" fill="#a5b4fc">17/17</text>
+      <text x="750" y="123" font-size="14" fill="#c4d1ed">README badges verified</text>
+    </g>
+    <path d="M25 158H875" stroke="#53658a" stroke-opacity=".35"/>
+    <text x="450" y="177" text-anchor="middle" fill="#9eadd4" font-size="12">Historical verification of nonempty public project repositories; see individual CI badges for current status.</text>
+  </g>
+</svg>
