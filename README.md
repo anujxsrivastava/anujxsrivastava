@@ -51,6 +51,7 @@ I build Python tools, backend systems and full-stack applications that solve pra
 <td width="50%" valign="top">
 <h3><a href="https://github.com/anujxsrivastava/Universal-Search">Universal Search</a></h3>
 <p>Local search for screenshots, scanned PDFs and documents using OCR and full-text indexing.</p>
+<p><a href="https://github.com/anujxsrivastava/Universal-Search#first-search-with-sample-files">Try three searches in English and Hindi</a> · <a href="https://github.com/anujxsrivastava/Universal-Search/blob/main/CONTRIBUTING.md">Share feedback</a></p>
 <p><code>Python · FastAPI · SQLite · OCR</code></p>
 <a href="https://github.com/anujxsrivastava/Universal-Search/actions/workflows/tests.yml"><img src="https://github.com/anujxsrivastava/Universal-Search/actions/workflows/tests.yml/badge.svg?branch=main" alt="Universal Search CI status"></a>
 </td>
@@ -65,6 +66,7 @@ I build Python tools, backend systems and full-stack applications that solve pra
 <td width="50%" valign="top">
 <h3><a href="https://github.com/anujxsrivastava/ResearchFlow">ResearchFlow</a></h3>
 <p>CSV analysis workspace and traceable sports-data analytics pipeline with charts and report exports.</p>
+<p><a href="https://github.com/anujxsrivastava/ResearchFlow#check-your-first-report">Check a report using six sample orders</a> · <a href="https://github.com/anujxsrivastava/ResearchFlow/blob/main/CONTRIBUTING.md">Share feedback</a></p>
 <p><code>Python · pandas · PostgreSQL</code></p>
 <a href="https://github.com/anujxsrivastava/ResearchFlow/actions/workflows/ci.yml"><img src="https://github.com/anujxsrivastava/ResearchFlow/actions/workflows/ci.yml/badge.svg?branch=main" alt="ResearchFlow CI status"></a>
 </td>
